@@ -12,18 +12,6 @@
 2. For example, using the StringBuilder class can boost performance when concatenating many strings together in a loop.
 
 ## **Example** :
-
-public class StringBuilderExample {
-    public static void main(String[] args) {
-        StringBuilder stringBuilder = new StringBuilder();
-
-        stringBuilder.append("Hello");
-        stringBuilder.append(" ");
-        stringBuilder.append("World");
-
-        String result = stringBuilder.toString();
-        System.out.println(result);
-    }
-}
+<img width="359" alt="image" src="https://github.com/Gayatri4857/wikipage/assets/146978849/3627fd08-bb4f-4134-a4d7-41affe971b73">
 
 # **String Buffer** :
