@@ -14,4 +14,15 @@
 ## **Example** :
 <img width="359" alt="image" src="https://github.com/Gayatri4857/wikipage/assets/146978849/3627fd08-bb4f-4134-a4d7-41affe971b73">
 
+
 # **String Buffer** :
+
+## **What is String Buffer** :
+1. A string buffer is like a String , but can be modified. 
+2. At any point in time it contains some particular sequence of characters, but the length and content of the sequence can be changed through certain method calls. String buffers are safe for use by multiple threads.
+3. A String Buffer is a similar concept to StringBuilder and is used for string manipulation in Java. 
+4. Like StringBuilder, String Buffer provides a mutable sequence of characters. 
+5. The key difference is that String Buffer is synchronized, making it thread-safe, whereas StringBuilder is not synchronized.
+
+## **Example** :
+<img width="350" alt="image" src="https://github.com/Gayatri4857/wikipage/assets/146978849/2dd265ed-c51b-448f-8e27-eabae3ed0c70">
