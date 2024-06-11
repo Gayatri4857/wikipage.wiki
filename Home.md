@@ -1,5 +1,20 @@
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
+# What is Web server : 
+1.	A web server is software and hardware that uses [HTTP](Hypertext Transfer Protocol) and other protocols to respond to [client]requests made over the World Wide Web. 
+2.	The main job of a web server is to display website content through storing, processing and delivering webpages to users. 
+3. 	Besides HTTP, web servers also support [SMTP](Simple Mail Transfer Protocol) and FTP (File Transfer Protocol), used for email, file transfer and storage.
+![image](https://github.com/Gayatri4857/wikipage/assets/146978849/1abcf16d-2532-42a3-ac89-a5205f11f83c)
+
+# What is App server : 
+1.	An application server is a server that hosts application or software that delivers a business application through a communication protocol.
+2.	 For a typical web application, the application server sits behind the web servers. 
+3.	An application server framework is a service layer model.
+4.	An application server is a server designed to run and manage web applications, handling both the business logic and the dynamic content generation. 
+5.	It often works alongside a web server, which handles the initial HTTP request and then forwards dynamic content requests to the application server.
+![image](https://github.com/Gayatri4857/wikipage/assets/146978849/6fd02b42-59f6-437a-ba32-6a77d1fda9b2)
+
+# Difference between web server and app server :
+
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
 xmlns:m="http://schemas.microsoft.com/office/2004/12/omml"
 xmlns="http://www.w3.org/TR/REC-html40">
@@ -11,16 +26,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=Originator content="Microsoft Word 15">
 <link rel=File-List
 href="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<link rel=Edit-Time-Data
-href="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_editdata.mso">
-<!--[if !mso]>
-<style>
-v\:* {behavior:url(#default#VML);}
-o\:* {behavior:url(#default#VML);}
-w\:* {behavior:url(#default#VML);}
-.shape {behavior:url(#default#VML);}
-</style>
-<![endif]--><!--[if gte mso 9]><xml>
+<!--[if gte mso 9]><xml>
  <o:OfficeDocumentSettings>
   <o:AllowPNG/>
  </o:OfficeDocumentSettings>
@@ -33,7 +39,7 @@ href="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
  <w:WordDocument>
   <w:View>Normal</w:View>
   <w:Zoom>0</w:Zoom>
-  <w:TrackMoves>false</w:TrackMoves>
+  <w:TrackMoves/>
   <w:TrackFormatting/>
   <w:PunctuationKerning/>
   <w:ValidateAgainstSchemas/>
@@ -659,13 +665,6 @@ href="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-font-pitch:variable;
 	mso-font-signature:3 0 0 0 1 0;}
 @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;
-	mso-font-charset:2;
-	mso-generic-font-family:auto;
-	mso-font-pitch:variable;
-	mso-font-signature:0 268435456 0 0 -2147483648 0;}
-@font-face
 	{font-family:Mangal;
 	panose-1:2 4 5 3 5 2 3 3 2 2;
 	mso-font-charset:0;
@@ -711,19 +710,6 @@ href="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_colorscheme
 	mso-ligatures:standardcontextual;
 	mso-fareast-language:EN-US;
 	mso-bidi-language:AR-SA;}
-a:link, span.MsoHyperlink
-	{mso-style-noshow:yes;
-	mso-style-priority:99;
-	color:blue;
-	text-decoration:underline;
-	text-underline:single;}
-a:visited, span.MsoHyperlinkFollowed
-	{mso-style-noshow:yes;
-	mso-style-priority:99;
-	color:#954F72;
-	mso-themecolor:followedhyperlink;
-	text-decoration:underline;
-	text-underline:single;}
 p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
 	{mso-style-priority:34;
 	mso-style-unhide:no;
@@ -846,94 +832,70 @@ p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxS
 	margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
-	{size:595.3pt 841.9pt;
+	{size:612.0pt 792.0pt;
 	margin:72.0pt 72.0pt 72.0pt 72.0pt;
-	mso-header-margin:35.4pt;
-	mso-footer-margin:35.4pt;
+	mso-header-margin:36.0pt;
+	mso-footer-margin:36.0pt;
 	mso-paper-source:0;}
 div.WordSection1
 	{page:WordSection1;}
  /* List Definitions */
  @list l0
-	{mso-list-id:284317387;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-230374238 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
-@list l0:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:54.0pt;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:90.0pt;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:126.0pt;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l0:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:162.0pt;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:198.0pt;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:234.0pt;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l0:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:270.0pt;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l0:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:306.0pt;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l0:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:342.0pt;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l1
 	{mso-list-id:342825675;
 	mso-list-type:hybrid;
 	mso-list-template-ids:-450167000 1619430556 1074331673 1074331675 1074331663 1074331673 1074331675 1074331663 1074331673 1074331675;}
+@list l0:level1
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;
+	mso-ansi-font-size:10.5pt;
+	font-family:"Helvetica",sans-serif;
+	mso-bidi-font-family:Mangal;
+	mso-bidi-theme-font:minor-bidi;
+	color:#333333;
+	mso-ansi-font-weight:normal;}
+@list l0:level2
+	{mso-level-number-format:alpha-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level3
+	{mso-level-number-format:roman-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:right;
+	text-indent:-9.0pt;}
+@list l0:level4
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level5
+	{mso-level-number-format:alpha-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level6
+	{mso-level-number-format:roman-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:right;
+	text-indent:-9.0pt;}
+@list l0:level7
+	{mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level8
+	{mso-level-number-format:alpha-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level9
+	{mso-level-number-format:roman-lower;
+	mso-level-tab-stop:none;
+	mso-level-number-position:right;
+	text-indent:-9.0pt;}
+@list l1
+	{mso-list-id:988090555;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-1347529758 -1484765176 1074331673 1074331675 1074331663 1074331673 1074331675 1074331663 1074331673 1074331675;}
 @list l1:level1
 	{mso-level-tab-stop:none;
 	mso-level-number-position:left;
@@ -982,213 +944,6 @@ div.WordSection1
 	mso-level-tab-stop:none;
 	mso-level-number-position:right;
 	text-indent:-9.0pt;}
-@list l2
-	{mso-list-id:988090555;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-1347529758 -1484765176 1074331673 1074331675 1074331663 1074331673 1074331675 1074331663 1074331673 1074331675;}
-@list l2:level1
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.5pt;
-	font-family:"Helvetica",sans-serif;
-	mso-bidi-font-family:Mangal;
-	mso-bidi-theme-font:minor-bidi;
-	color:#333333;
-	mso-ansi-font-weight:normal;}
-@list l2:level2
-	{mso-level-number-format:alpha-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;}
-@list l2:level3
-	{mso-level-number-format:roman-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:right;
-	text-indent:-9.0pt;}
-@list l2:level4
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;}
-@list l2:level5
-	{mso-level-number-format:alpha-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;}
-@list l2:level6
-	{mso-level-number-format:roman-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:right;
-	text-indent:-9.0pt;}
-@list l2:level7
-	{mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;}
-@list l2:level8
-	{mso-level-number-format:alpha-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;}
-@list l2:level9
-	{mso-level-number-format:roman-lower;
-	mso-level-tab-stop:none;
-	mso-level-number-position:right;
-	text-indent:-9.0pt;}
-@list l3
-	{mso-list-id:1578518865;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-258967704 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
-@list l3:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:90.0pt;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l3:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:126.0pt;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l3:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:162.0pt;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l3:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:198.0pt;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l3:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:234.0pt;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l3:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:270.0pt;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l3:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:306.0pt;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l3:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:342.0pt;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l3:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	margin-left:378.0pt;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l4
-	{mso-list-id:2057122891;
-	mso-list-template-ids:-1033873528;}
-@list l4:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:72.0pt;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	mso-ansi-font-size:10.0pt;
-	font-family:"Courier New";
-	mso-bidi-font-family:"Times New Roman";}
-@list l5
-	{mso-list-id:2070567079;
-	mso-list-type:hybrid;
-	mso-list-template-ids:-2139848844 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653 1074331649 1074331651 1074331653;}
-@list l5:level1
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l5:level2
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l5:level3
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l5:level4
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l5:level5
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l5:level6
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
-@list l5:level7
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Symbol;}
-@list l5:level8
-	{mso-level-number-format:bullet;
-	mso-level-text:o;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:"Courier New";}
-@list l5:level9
-	{mso-level-number-format:bullet;
-	mso-level-text:;
-	mso-level-tab-stop:none;
-	mso-level-number-position:left;
-	text-indent:-18.0pt;
-	font-family:Wingdings;}
 ol
 	{margin-bottom:0cm;}
 ul
@@ -1253,192 +1008,8 @@ table.MsoTableGrid
 <![endif]-->
 </head>
 
-<body lang=EN-IN link=blue vlink="#954F72" style='tab-interval:36.0pt;
-word-wrap:break-word'>
+<body lang=EN-IN style='tab-interval:36.0pt;word-wrap:break-word'>
 <!--StartFragment-->
-
-<p class=MsoNormal style='text-indent:36.0pt'><b><span style='font-size:14.0pt;
-line-height:107%'>What is Web server :<o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='text-indent:36.0pt'><b><span style='font-size:14.0pt;
-line-height:107%'><o:p>&nbsp;</o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt;mso-list:l5 level1 lfo1'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1;mso-bidi-font-weight:
-bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1;background:
-white'>A web server is software and hardware that uses&nbsp;</span></span><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><a
-href="https://www.techtarget.com/whatis/definition/HTTP-Hypertext-Transfer-Protocol"
-style='transition: color 0.2s ease 0s;font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;text-align:start;widows: 2;-webkit-text-stroke-width: 0px;
-word-spacing:0px'><span style='font-family:"Arial",sans-serif;color:black;
-mso-themecolor:text1;background:white'>HTTP</span></a></span><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1;background:white'><span style='font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;text-align:start;widows: 2;-webkit-text-stroke-width: 0px;
-text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;
-float:none;word-spacing:0px'>&nbsp;(Hypertext Transfer Protocol) and other
-protocols to respond to&nbsp;</span></span><span style='font-size:12.0pt;
-line-height:107%;color:black;mso-themecolor:text1'><a
-href="https://www.techtarget.com/searchenterprisedesktop/definition/client"
-style='transition: color 0.2s ease 0s;font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;text-align:start;widows: 2;-webkit-text-stroke-width: 0px;
-word-spacing:0px'><span style='font-family:"Arial",sans-serif;color:black;
-mso-themecolor:text1;background:white'>client</span></a></span><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1;background:white'><span style='font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;text-align:start;widows: 2;-webkit-text-stroke-width: 0px;
-text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;
-float:none;word-spacing:0px'>&nbsp;requests made over the World Wide Web. </span><b><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt;mso-list:l5 level1 lfo1'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1;mso-bidi-font-weight:
-bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1;background:
-white'>The main job of a web server is to display website content through
-storing, processing and delivering webpages to users. </span><b><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt;mso-list:l5 level1 lfo1'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1;mso-bidi-font-weight:
-bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1;background:
-white'>Besides HTTP, web servers also support&nbsp;</span></span><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><a
-href="https://www.techtarget.com/whatis/definition/SMTP-Simple-Mail-Transfer-Protocol"
-style='transition: color 0.2s ease 0s;font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;text-align:start;widows: 2;-webkit-text-stroke-width: 0px;
-word-spacing:0px'><span style='font-family:"Arial",sans-serif;color:black;
-mso-themecolor:text1;background:white'>SMTP</span></a></span><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1;background:white'><span style='font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;text-align:start;widows: 2;-webkit-text-stroke-width: 0px;
-text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;
-float:none;word-spacing:0px'>&nbsp;(Simple Mail Transfer Protocol) and FTP
-(File Transfer Protocol), used for email, file transfer and storage.</span></span><b><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></b></p>
-
-<p class=MsoNormal style='margin-left:18.0pt'><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shapetype
- id="_x0000_t75" coordsize="21600,21600" o:spt="75" o:preferrelative="t"
- path="m@4@5l@4@11@9@11@9@5xe" filled="f" stroked="f">
- <v:stroke joinstyle="miter"/>
- <v:formulas>
-  <v:f eqn="if lineDrawn pixelLineWidth 0"/>
-  <v:f eqn="sum @0 1 0"/>
-  <v:f eqn="sum 0 0 @1"/>
-  <v:f eqn="prod @2 1 2"/>
-  <v:f eqn="prod @3 21600 pixelWidth"/>
-  <v:f eqn="prod @3 21600 pixelHeight"/>
-  <v:f eqn="sum @0 0 1"/>
-  <v:f eqn="prod @6 1 2"/>
-  <v:f eqn="prod @7 21600 pixelWidth"/>
-  <v:f eqn="sum @8 21600 0"/>
-  <v:f eqn="prod @7 21600 pixelHeight"/>
-  <v:f eqn="sum @10 21600 0"/>
- </v:formulas>
- <v:path o:extrusionok="f" gradientshapeok="t" o:connecttype="rect"/>
- <o:lock v:ext="edit" aspectratio="t"/>
-</v:shapetype><v:shape id="Picture_x0020_1" o:spid="_x0000_i1026" type="#_x0000_t75"
- alt="Web server - Wikipedia" style='width:331pt;height:214.5pt;visibility:visible;
- mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
-  o:title="Web server - Wikipedia"/>
-</v:shape><![endif]--><![if !vml]><img border=0 width=441 height=286
-src="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_image001.png"
-alt="Web server - Wikipedia" v:shapes="Picture_x0020_1"><![endif]></span><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></p>
-
-<p class=MsoNormal style='margin-left:18.0pt'><span style='font-size:12.0pt;
-line-height:107%;color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='margin-left:18.0pt'><b><span style='font-size:14.0pt;
-line-height:107%;color:black;mso-themecolor:text1'>What is App server : <o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpFirst style='margin-left:54.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l0 level1 lfo2'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1;mso-bidi-font-weight:
-bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1;background:
-white'>An application server is&nbsp;</span>a server that hosts application or
-software that delivers a business application through a communication protocol.</span><b><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l0 level1 lfo2'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1;mso-bidi-font-weight:
-bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1;background:
-white'><span style='mso-spacerun:yes'> </span>For a typical web application,
-the application server sits behind the web servers. </span><b><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l0 level1 lfo2'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1;mso-bidi-font-weight:
-bold'><span style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1;background:
-white'>An application server framework is a service layer model.</span></span><b><span
-style='font-size:12.0pt;line-height:107%;color:black;mso-themecolor:text1'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l0 level1 lfo2'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1'>An <strong><span
-style='font-family:"Arial",sans-serif;font-weight:normal'>application server</span></strong>
-is a server designed to run and manage web applications, handling both the
-business logic and the dynamic content generation. <o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l0 level1 lfo2'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:black;mso-themecolor:text1'><span
-style='mso-list:Ignore'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><![endif]><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1'>It often works
-alongside a web server, which handles the initial HTTP request and then
-forwards dynamic content requests to the application server.<o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><span style='mso-no-proof:yes'><!--[if gte vml 1]><v:shape id="Picture_x0020_3"
- o:spid="_x0000_i1025" type="#_x0000_t75" alt="Application Servers: Basics You Need to Know"
- style='width:326.5pt;height:167pt;visibility:visible;mso-wrap-style:square'>
- <v:imagedata src="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_image002.png"
-  o:title=" Basics You Need to Know"/>
-</v:shape><![endif]--><![if !vml]><img border=0 width=435 height=223
-src="file:///C:/Users/hemag/AppData/Local/Temp/msohtmlclip1/01/clip_image003.jpg"
-alt="Application Servers: Basics You Need to Know" v:shapes="Picture_x0020_3"><![endif]></span><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'><o:p></o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><span style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'>Difference between web server and app server
-:<o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></b></p>
 
 
 Web Server | App Server
@@ -1451,239 +1022,41 @@ Web Server | App Server
 
 
 
-<p class=MsoListParagraphCxSpFirst style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
+<p class=MsoListParagraph style='margin-left:54.0pt;mso-add-space:auto'><b><span
+style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
 color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:14.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'>Tomcat :<o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:14.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:14.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'>What is tomcat :<o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:54.0pt;mso-add-space:
-auto'><b><span style='font-size:14.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:black;mso-themecolor:text1'><span style='mso-spacerun:yes'> </span><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l3 level1 lfo5'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:#595959;mso-themecolor:text1;
-mso-themetint:166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000";mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:#595959;mso-themecolor:text1;mso-themetint:166;mso-style-textfill-fill-color:
-#595959;mso-style-textfill-fill-themecolor:text1;mso-style-textfill-fill-alpha:
-100.0%;mso-style-textfill-fill-colortransforms:"lumm=65000 lumo=35000";
-background:white'>Tomcat is an open-source web server and servlet. </span><b><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:#595959;mso-themecolor:text1;mso-themetint:166;mso-style-textfill-fill-color:
-#595959;mso-style-textfill-fill-themecolor:text1;mso-style-textfill-fill-alpha:
-100.0%;mso-style-textfill-fill-colortransforms:"lumm=65000 lumo=35000"'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l3 level1 lfo5'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:#595959;mso-themecolor:text1;
-mso-themetint:166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000";mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:#595959;mso-themecolor:text1;mso-themetint:166;mso-style-textfill-fill-color:
-#595959;mso-style-textfill-fill-themecolor:text1;mso-style-textfill-fill-alpha:
-100.0%;mso-style-textfill-fill-colortransforms:"lumm=65000 lumo=35000";
-background:white'>The Apache Software Foundation has developed it. It is used
-widely for hosting Java-based applications on the web.</span><b><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:#595959;mso-themecolor:text1;mso-themetint:166;mso-style-textfill-fill-color:
-#595959;mso-style-textfill-fill-themecolor:text1;mso-style-textfill-fill-alpha:
-100.0%;mso-style-textfill-fill-colortransforms:"lumm=65000 lumo=35000"'><o:p></o:p></span></b></p>
-
-<p class=MsoListParagraphCxSpMiddle style='margin-left:90.0pt;mso-add-space:
-auto;text-indent:-18.0pt;mso-list:l3 level1 lfo5'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:#595959;mso-themecolor:text1;
-mso-themetint:166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000";mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:#595959;mso-themecolor:text1;mso-themetint:166;mso-style-textfill-fill-color:
-#595959;mso-style-textfill-fill-themecolor:text1;mso-style-textfill-fill-alpha:
-100.0%;mso-style-textfill-fill-colortransforms:"lumm=65000 lumo=35000";
-background:white'><span style='mso-spacerun:yes'> </span>It is built on Java
-technologies and implements the&nbsp;</span></span><span style='font-size:12.0pt;
-line-height:107%;font-family:"Arial",sans-serif;color:#595959;mso-themecolor:
-text1;mso-themetint:166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000"'><a
-href="https://www.simplilearn.com/tutorials/java-tutorial/java-servlets"
-target="_blank" style='box-sizing: border-box;cursor:pointer;font-variant-ligatures: normal;
-font-variant-caps: normal;orphans: 2;widows: 2;-webkit-text-stroke-width: 0px;
-word-spacing:0px'><span style='color:#595959;mso-themecolor:text1;mso-themetint:
-166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000";background:white;text-decoration:none;text-underline:
-none'>Java Servlet</span></a><span style='background:white'><span
-style='font-variant-ligatures: normal;font-variant-caps: normal;orphans: 2;
-widows: 2;-webkit-text-stroke-width: 0px;text-decoration-thickness: initial;
-text-decoration-style: initial;text-decoration-color: initial;float:none;
-word-spacing:0px'>&nbsp;and JavaServer Pages (JSP) specifications. </span><b><o:p></o:p></b></span></p>
-
-<p class=MsoListParagraphCxSpLast style='margin-left:90.0pt;mso-add-space:auto;
-text-indent:-18.0pt;mso-list:l3 level1 lfo5'><![if !supportLists]><span
-style='font-size:12.0pt;line-height:107%;font-family:Symbol;mso-fareast-font-family:
-Symbol;mso-bidi-font-family:Symbol;color:#595959;mso-themecolor:text1;
-mso-themetint:166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000";mso-bidi-font-weight:bold'><span style='mso-list:Ignore'>·<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span></span><![endif]><span
-style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-color:#595959;mso-themecolor:text1;mso-themetint:166;mso-style-textfill-fill-color:
-#595959;mso-style-textfill-fill-themecolor:text1;mso-style-textfill-fill-alpha:
-100.0%;mso-style-textfill-fill-colortransforms:"lumm=65000 lumo=35000";
-background:white'>Tomcat acts as a bridge between web servers and Java-based
-applications, facilitating the execution of dynamic content and processing
-client requests.</span></span><b><span style='font-size:12.0pt;line-height:
-107%;font-family:"Arial",sans-serif;color:#595959;mso-themecolor:text1;
-mso-themetint:166;mso-style-textfill-fill-color:#595959;mso-style-textfill-fill-themecolor:
-text1;mso-style-textfill-fill-alpha:100.0%;mso-style-textfill-fill-colortransforms:
-"lumm=65000 lumo=35000"'><o:p></o:p></span></b></p>
-
-<b><span style='font-size:12.0pt;line-height:107%;font-family:"Arial",sans-serif;
-mso-fareast-font-family:Calibri;mso-fareast-theme-font:minor-latin;color:black;
-mso-themecolor:text1;mso-ansi-language:EN-IN;mso-fareast-language:EN-US;
-mso-bidi-language:AR-SA'><br clear=all style='mso-special-character:line-break;
-page-break-before:always'>
-</span></b>
-
-<p class=MsoNormal><b><span style='font-size:12.0pt;line-height:107%;
-font-family:"Arial",sans-serif;color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></b></p>
-
-<p class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-line-height:normal;mso-outline-level:3'><b><span style='font-size:12.0pt;
-font-family:"Arial",sans-serif;mso-fareast-font-family:"Times New Roman";
-mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:EN-IN;mso-bidi-language:
-HI'>Key Features of Tomcat<o:p></o:p></span></b></p>
-
-<ol start=1 type=1>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>Servlet Container:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>Tomcat is primarily a servlet container. It
-      implements the Java Servlet and JavaServer Pages (JSP) specifications
-      from Oracle, providing a &quot;pure Java&quot; HTTP web server
-      environment for running Java code.<o:p></o:p></span></li>
- </ul>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>JavaServer Pages (JSP) Support:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>It supports JSP, allowing developers to
-      create dynamic web pages based on HTML, XML, or other document types.<o:p></o:p></span></li>
- </ul>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>WebSocket Support:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>Tomcat supports the WebSocket protocol,
-      enabling two-way communication between the server and the client.<o:p></o:p></span></li>
- </ul>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>High Performance:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>Designed for performance, Tomcat is capable
-      of handling a large number of concurrent connections and providing
-      efficient request processing.<o:p></o:p></span></li>
- </ul>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>Extensibility:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>Tomcat's modular architecture allows for
-      extensions and integration with other technologies, making it highly
-      extensible.<o:p></o:p></span></li>
- </ul>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>Security Features:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>Tomcat includes several security features
-      like SSL/TLS support, security realms for authentication, and security
-      managers to define security policies.<o:p></o:p></span></li>
- </ul>
- <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:auto;
-     line-height:normal;mso-list:l4 level1 lfo6;tab-stops:list 36.0pt'><span
-     style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-     "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-     EN-IN;mso-bidi-language:HI'>Management and Monitoring:<o:p></o:p></span></li>
- <ul type=circle>
-  <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
-      auto;line-height:normal;mso-list:l4 level2 lfo6;tab-stops:list 72.0pt'><span
-      style='font-size:12.0pt;font-family:"Arial",sans-serif;mso-fareast-font-family:
-      "Times New Roman";mso-font-kerning:0pt;mso-ligatures:none;mso-fareast-language:
-      EN-IN;mso-bidi-language:HI'>It provides a web-based administration
-      console and support for JMX (Java Management Extensions) to monitor and
-      manage the server.<o:p></o:p></span></li>
- </ul>
-</ol>
-
-<p class=MsoNormal><span style='font-size:12.0pt;line-height:107%;font-family:
-"Arial",sans-serif;color:black;mso-themecolor:text1'><o:p>&nbsp;</o:p></span></p>
 
 <!--EndFragment-->
 </body>
 
 </html>
+
+# Tomcat :
+
+## What is tomcat :
+1.	Tomcat is an open-source web server and servlet. 
+2.	The Apache Software Foundation has developed it. It is used widely for hosting Java-based applications on the web.
+3.	 It is built on Java technologies and implements the [Java Servlet] and JavaServer Pages (JSP) specifications. 
+4.	Tomcat acts as a bridge between web servers and Java-based applications, facilitating the execution of dynamic content and processing client requests.
+
+## Key Features of Tomcat : 
+
+1.	Servlet Container:
+	Tomcat is primarily a servlet container. It implements the Java Servlet and JavaServer Pages (JSP) specifications from Oracle, providing a "pure Java" HTTP web server environment for running Java code.
+2.	JavaServer Pages (JSP) Support:
+	It supports JSP, allowing developers to create dynamic web pages based on HTML, XML, or other document types.
+3.	WebSocket Support:
+	Tomcat supports the WebSocket protocol, enabling two-way communication between the server and the client.
+4.	High Performance:
+	Designed for performance, Tomcat is capable of handling a large number of concurrent connections and providing efficient request processing.
+5.	Extensibility:
+	Tomcat's modular architecture allows for extensions and integration with other technologies, making it highly extensible.
+6.	Security Features:
+	Tomcat includes several security features like SSL/TLS support, security realms for authentication, and security managers to define security policies.
+7.	Management and Monitoring:
+	It provides a web-based administration console and support for JMX (Java Management Extensions) to monitor and manage the server.
+
+
+
+
 
